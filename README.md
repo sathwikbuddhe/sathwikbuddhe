@@ -61,9 +61,6 @@
 ---
 
 ## 🛡️ Cybersecurity Enthusiast
-- Passionate about **Vulnerability Assessment & Penetration Testing (VAPT)**
-- Applying knowledge in **network security, cryptography, and Linux environments**
----
 
 ## 📫 Contact
 
