@@ -62,6 +62,7 @@
 
 ## 🛡️ Cybersecurity Enthusiast
 
+---
 ## 📫 Contact
 
 <a href="mailto:varmasathwik7@gmail.com">
