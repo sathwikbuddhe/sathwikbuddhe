@@ -60,7 +60,7 @@
 
 ---
 
-## 🛡️ Cybersecurity Enthusiast
+Cybersecurity enthusiast 
 
 ---
 ## 📫 Contact
