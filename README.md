@@ -58,11 +58,7 @@
 </tr>
 </table>
 
----
 
-Cybersecurity enthusiast 
-
----
 ## 📫 Contact
 
 <a href="mailto:varmasathwik7@gmail.com">
