@@ -23,6 +23,20 @@
 </td>
 
 <td align="center">
+<a href="https://www.udemy.com/certificate/UC-4ba0d47b-3342-4205-a3b1-87188e5ce247/">
+<img src="https://img.shields.io/badge/Udemy-Learn_Wireshark_Like_a_Pro-blue?logo=udemy" width="260"/>
+</a>
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<a href="https://www.udemy.com/certificate/UC-fff9ee7b-55fc-412d-a784-a0fe48c5a682/">
+<img src="https://img.shields.io/badge/Udemy-Master_Email_Security_2025-teal?logo=udemy" width="260"/>
+</a>
+</td>
+
+<td align="center">
 <a href="https://www.freecodecamp.org/certification/sathwik_buddhe/responsive-web-design">
 <img src="https://img.shields.io/badge/freeCodeCamp-Responsive_Web_Design-brightgreen?logo=freecodecamp" width="260"/>
 </a>
@@ -46,19 +60,17 @@
 
 ---
 
-## 🎯 Current Goal
-- Actively seeking **Cybersecurity Internship / Entry-Level Role**
-- Interested in **Vulnerability Assessment & Penetration Testing (VAPT)**
+## 🛡️ Cybersecurity Enthusiast
+- Passionate about **Vulnerability Assessment & Penetration Testing (VAPT)**
 - Applying knowledge in **network security, cryptography, and Linux environments**
-- Building **practical security tools and real-world cybersecurity projects**
-
 ---
+
 ## 📫 Contact
 
 <a href="mailto:varmasathwik7@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-Email-red?logo=gmail&logoColor=white" height="40">
 </a>
 
-<a href="https://www.linkedin.com/in/sathwik-buddhe-5152053b0/">
+<a href="https://www.linkedin.com/in/sathwikbuddhe">
 <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&logoColor=white" height="40">
 </a>
